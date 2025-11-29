@@ -1,0 +1,45 @@
+DIAGRAM PRZYPADKÓW UŻYCIA (ASCII) - ROZSZERZONY
+
+ Student (18-25 lat)
+O
+ /|\
+ / \
+|
+|  ---------------------------------------------------------------
+| |                      APLIKACJA PLANOWANIA                      |
+| |----------------------------------------------------------------
+| |  GŁÓWNE MODUŁY                                        Integracje
+| |  (Lista zadań)              (Kalendarz)              (Synchronizacja)
+| |   - dodaj zadanie           - widok dzienny/tygodniowy  - konto (Google, iCloud)
+| |   - pola: tytuł, opis, tag  - widok miesięczny          - dwukierunkowy sync
+| |   - przypomnienie, termin   - przeciągnij i upuść       - import/eksport (CSV, iCal)
+| |   - priorytet (N/W/Ś)       - tworzenie wydarzeń        - kopia zapasowa w chmurze
+| |   - przypisz czas (est.)    - powtarzające się wydarzenia- eksport PDF/CSV
+| |
+| |  ZARZĄDZANIE ZADANIEM        ORGANIZACJA                 POWIADOMIENIA
+| |   - podzadania                - projekty/kategorie        - push/Email/SMS
+| |   - checklista                - etykiety/filtry           - konfiguracja dźwięku
+| |   - załączniki (pliki, linki) - sortowanie i przeszukiwanie- przypomnienia przed i w dniu
+| |   - powiązane materiały       - szablony zadań            - snooze / odroczenie
+| |
+| |  PLANOWANIE I GENEROWANIE     ANALITYKA I POSTĘP          FUNKCJE DODATKOWE
+| |   - automatyczne planowanie   - wykresy postępów          - tryb offline
+| |     tygodniowy (priorytety)  - statystyki tyg./mies.     - import z innych aplikacji
+| |   - propozycje sesji nauki    - cele i śledzenie nawyków  - skróty klawiszowe
+| |   - algorytm rekomendacji     - raporty PDF/CSV           - tematy (ciemny/jasny)
+| |   - pomodoro / time-blocking  - historyczne przeglądy     - dostępność (kontrast, powiększ.)
+| |
+| |  USTAWIENIA I BEZPIECZEŃSTWO  WSPÓŁPRACA I UDOSTĘPNIANIE   POMOC I EDUKACJA
+| |   - profil użytkownika        - współdzielenie projektów   - tutorial i onboarding
+| |   - role / uprawnienia        - komentarze i zadania       - FAQ i centrum pomocy
+| |   - szyfrowanie danych        - udostępnianie linków       - tipy planowania nauki
+| |   - backup / przywracanie     - powiadomienia dla grupy   - przykładowe szablony planów
+| |----------------------------------------------------------------
+| |  PRZYKŁADOWE PRZYPADKI UŻYCIA (krótkie opisy)
+| |   - Utwórz zadanie z terminem i przypomnieniem
+| |   - Zaplanuj tygodniowy plan nauki na podstawie listy
+| |   - Przeciągnij zadanie na inny dzień w kalendarzu
+| |   - Udostępnij projekt koledze i przypisz zadania
+| |   - Eksportuj harmonogram do pliku iCal
+| |----------------------------------------------------------------
+|  ----------------------------------------------------------------

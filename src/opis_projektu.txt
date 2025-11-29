@@ -1,0 +1,5 @@
+Projekt dotyczy aplikacji pomagającej studentom planować naukę i zarządzać obowiązkami.
+Rozwiązuje problem braku struktury i przeładowania informacjami, oferując przejrzyste narzędzia do organizacji czasu.
+Odbiorcami są osoby w wieku 18–25 lat, które chcą lepiej organizować zadania i zwiększyć efektywność nauki.
+W aplikacji znajdą się między innymi lista zadań, kalendarz tygodniowy oraz możliwość ustawiania priorytetów.
+Dodatkowo proste statystyki pozwolą śledzić postępy i dostosowywać plan nauki do indywidualnych potrzeb.

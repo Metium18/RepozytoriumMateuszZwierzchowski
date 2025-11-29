@@ -1,0 +1,39 @@
+Inspiracje projektu
+
+I. Inspiracje (słowa, skojarzenia, pomysły)
+- słowa-klucze: minimalizm, produktywność, grywalizacja, personalizacja, społeczność, dostępność, automatyzacja, analiza
+- skojarzenia: karta zadań, szybkie powtórki, motywacja wizualna, progres bar, mikrozadania
+- pomysły: aplikacja do nauki z krótkimi sesjami, narzędzie do organizacji pomysłów i projektów, generator wyzwań dziennych, system rekomendacji zadań
+
+II. Krótka lista elementów projektu
+- interfejs użytkownika: dashboard, lista zadań, widok szczegółów zadania, profil użytkownika
+- backend: REST API, warstwa logiki, baza danych
+- uwierzytelnianie: rejestracja, logowanie, reset hasła
+- funkcje użytkowe: tworzenie/edycja zadań, tagi, filtrowanie, przypomnienia, powtarzanie zadań
+- analityka: statystyki, wykresy postępów
+- integracje: eksport/import (JSON/CSV), integracja z kalendarzem
+- infrastruktura: testy, CI/CD, prosty hosting
+
+III. Wstępne dane wejściowe
+- kategorie (przykładowe): Nauka, Praca, Hobby, Zdrowie, Dom
+- role użytkowników: admin, użytkownik
+- lista funkcji (przykładowa): createTask(title, description, category, dueDate, priority, tags), editTask(id,...), completeTask(id), listTasks(filter), setReminder(id, time)
+- formaty danych: JSON dla API, lokalne przechowywanie (IndexedDB lub plik)
+- przykładowy obiekt zadania:
+    {
+        "id": "uuid",
+        "title": "Przykładowe zadanie",
+        "description": "Krótki opis",
+        "category": "Nauka",
+        "dueDate": "2025-01-15T18:00:00Z",
+        "priority": "medium",
+        "tags": ["powtórka","egzamin"],
+        "repeat": "none",
+        "completed": false
+    }
+
+IV. Lista źródeł pomysłu
+- znajomy: rozmowa z kolegą z uczelni o organizacji nauki
+- własna potrzeba: chęć lepszej organizacji krótkich sesji nauki i powtórek
+- przypadek: inspiracja podczas pracy nad innym narzędziem do notatek
+- obserwacje: analiza popularnych aplikacji do zarządzania zadaniami i brak prostoty w codziennych mikrozadaniach
